@@ -41,6 +41,10 @@ After training, to perform data assimilation using ESMDA: run assimilation_disc.
 
 *Note: For this, you will need to install the IMEX simulator of CMG (Computer Modelling Group).
 
+### 4. Download of datasets
+
+https://drive.google.com/drive/folders/1zYR8KPVr0mY-MfObsjGaod0iMbWD5swn?usp=sharing
+
 
 
 2 - For the VAE model, within the VAE folder, simply repeat the previous steps, only changing the model name:
