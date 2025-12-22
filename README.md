@@ -6,9 +6,9 @@ VAE-GAN is a python3 project providing tools for the parameterization of reservo
 
 Version 1.0 - December 2025 
 
-<img src="https://github.com/LASG-USP/VAE-GAN/blob/main/Fig.15.png" width="900">
+<img src="https://github.com/LASG-USP/VAE-GAN/blob/main/Fig.15.png" width="1200">
 
-<img src="https://github.com/LASG-USP/VAE-GAN/blob/main/Fig.28.png" width="900">
+<img src="https://github.com/LASG-USP/VAE-GAN/blob/main/Fig.28.png" width="1200">
 
 
 ## Installation from github
