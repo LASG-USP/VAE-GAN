@@ -65,6 +65,8 @@ https://drive.google.com/drive/folders/1zYR8KPVr0mY-MfObsjGaod0iMbWD5swn?usp=sha
 https://drive.google.com/drive/folders/18b5SooLqCjMeTuYGJQXmROEnnuttsMQO?usp=sharing
 
 
+### OBS. 
+Don't forget to place the datasets and simfiles folders inside each folder before running!
 
 
 ## Documentation
