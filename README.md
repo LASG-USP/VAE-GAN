@@ -8,7 +8,7 @@ Version 1.0 - December 2025
 
 <img src="https://github.com/LASG-USP/VAE-GAN/blob/main/Fig.15.png" width="900">
 
-<img src="https://github.com/LASG-USP/VAE-GAN/blob/main/Fig.25.png" width="900">
+<img src="https://github.com/LASG-USP/VAE-GAN/blob/main/Fig.28.png" width="900">
 
 
 ## Installation from github
