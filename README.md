@@ -85,4 +85,4 @@ To verify the quality and geological realism of the generated samples: variogram
 The VAE-GAN package implements three deep learning models (DCGAN, DCVAE and VAE-GAN) for parameterization and data assimilation that were
 investigated and discussed in:
 
-SAMPAIO, M. A.; RANAZZI, P. H.; BLUNT, M. J., Enhancing the Parameterization of Reservoir Properties for Data Assimilation Using Deep VAE-GAN, submitted to the Computers & Geosciences journal.
+SAMPAIO, M. A.; RANAZZI, P. H.; BLUNT, M. J., Enhancing the Parameterization of Reservoir Properties for Data Assimilation Using Deep VAE-GAN, Computers & Geosciences. Volume 214, August 2026, 106196. https://doi.org/10.1016/j.cageo.2026.106196
